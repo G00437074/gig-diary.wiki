@@ -1,4 +1,4 @@
-Welcome to the gig-diary wiki!# Gig Diary User Guide
+Welcome to the gig-diary wiki!
 
 This guide explains how to use Gig Diary to keep track of the gigs you've been to and the ones you have tickets for.
 
