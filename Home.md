@@ -2,6 +2,8 @@ Welcome to the gig-diary wiki!
 
 This guide explains how to use Gig Diary to keep track of the gigs you've been to and the ones you have tickets for.
 
+<img width="1392" height="675" alt="Screenshot 2026-11-24 at 19 38 57" src="https://github.com/user-attachments/assets/8c8ecf76-fdfd-4bf5-8361-d3831e352f82" />
+
 To get the app running on your computer first, follow the steps in the README on the main page of this repository.
 
 ## Moving around the app
