@@ -52,6 +52,9 @@ Type in the search box on My Gigs to filter your gigs by artist, venue or city. 
 2. Change whatever you need. A common one is adding a rating after you've been to an upcoming gig.
 3. Click **Save changes**.
 
+<img width="692" height="593" alt="Screenshot 2026-12-09 at 11 41 55" src="https://github.com/user-attachments/assets/7a649961-729b-4d1b-b916-9a3b7ce592dc" />
+
+
 ## Deleting a gig
 
 1. Click **Delete** on the gig.
